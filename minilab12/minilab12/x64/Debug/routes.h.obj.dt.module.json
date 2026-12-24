@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "minilab12\\x64\\Debug\\routes.obj",
+            "outputs": [
+                "minilab12\\x64\\Debug\\routes.h.obj.dt.module.json",
+                "minilab12\\x64\\Debug\\routes.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
